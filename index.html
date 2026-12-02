@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>نموذج الحرم التعليمي التفاعلي (١٠ مشاهد 360°) — جولة افتراضية 360°</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="tc-app">
+    <canvas id="tc-gl-canvas"></canvas>
+    <div id="tc-flat-wrap"><img id="tc-flat-img" alt="مشهد" /></div>
+    <div id="tc-vignette"></div>
+    <div id="tc-hotspots"></div>
+    <div id="tc-transition"></div>
+    <div id="tc-door-fx">
+      <div class="tc-door-leaf left"></div>
+      <div class="tc-door-leaf right"></div>
+    </div>
+
+    <div class="tc-hud-top">
+      <div class="tc-card">
+        <div id="tc-scene-title" class="tc-title"></div>
+        <div id="tc-scene-desc" class="tc-sub"></div>
+      </div>
+      <div class="tc-controls">
+        <div id="tc-compass" class="tc-btn" style="font-family:monospace">0°</div>
+        <button id="tc-auto-btn" class="tc-btn" type="button">▶ جولة تلقائية</button>
+        <button id="tc-gyro-btn" class="tc-btn" type="button">🧭 الجيروسكوب</button>
+        <button id="tc-audio-btn" class="tc-btn" type="button" style="display:none">الصوت</button>
+        <button id="tc-fs-btn" class="tc-btn tc-btn-accent" type="button">ملء الشاشة</button>
+      </div>
+    </div>
+
+    <div id="tc-strip" class="tc-strip"></div>
+
+    <div id="tc-modal-backdrop">
+      <div class="tc-modal">
+        <div class="tc-modal-head">
+          <span id="tc-modal-title"></span>
+          <button id="tc-modal-close" class="tc-btn" type="button">✕</button>
+        </div>
+        <div id="tc-modal-body" class="tc-modal-body"></div>
+      </div>
+    </div>
+  </div>
+  <script src="js/project-data.js"></script>
+  <script src="js/viewer.js"></script>
+</body>
+</html>
